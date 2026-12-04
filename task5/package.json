@@ -1,0 +1,20 @@
+{
+  "name": "laba22-task5",
+  "version": "1.0.0",
+  "description": "Лабораторная работа №22 — Задание 5 (Koa + MySQL)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "migrate": "node scripts/migrate.js up",
+    "migrate:rollback": "node scripts/migrate.js down"
+  },
+  "author": "Максим Мазан Борисович, группа 401, БТК",
+  "license": "MIT",
+  "dependencies": {
+    "@koa/router": "^13.1.0",
+    "dotenv": "^16.4.5",
+    "koa": "^2.15.3",
+    "koa-bodyparser": "^4.4.1",
+    "mysql2": "^3.11.0"
+  }
+}
