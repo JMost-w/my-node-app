@@ -1,0 +1,17 @@
+{
+  "name": "laba23-task5",
+  "version": "1.0.0",
+  "description": "Лабораторная работа №23 — Задание 5 (Koa + MongoDB + WS)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "author": "Максим Мазан Борисович, группа 401, БТК",
+  "license": "MIT",
+  "dependencies": {
+    "@koa/router": "^13.1.0",
+    "dotenv": "^16.4.5",
+    "koa": "^2.15.3",
+    "koa-bodyparser": "^4.4.1",
+    "mongodb": "^6.10.0",
+    "ws": "^8.18.0"
+  }
+}
