@@ -1,0 +1,13 @@
+{
+  "name": "laba23-task4",
+  "version": "1.0.0",
+  "description": "Лабораторная работа №23 — Задание 4 (транзакции, реплика-сет)",
+  "main": "mongodb-transactions.js",
+  "scripts": { "start": "node mongodb-transactions.js" },
+  "author": "Максим Мазан Борисович, группа 401, БТК",
+  "license": "MIT",
+  "dependencies": {
+    "mongodb": "^6.10.0",
+    "dotenv": "^16.4.5"
+  }
+}

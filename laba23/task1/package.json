@@ -1,0 +1,15 @@
+{
+  "name": "laba23-task1",
+  "version": "1.0.0",
+  "description": "Лабораторная работа №23 — Задание 1 (MongoDB)",
+  "main": "mongodb-connect.js",
+  "scripts": {
+    "start": "node mongodb-connect.js"
+  },
+  "author": "Максим Мазан Борисович, группа 401, БТК",
+  "license": "MIT",
+  "dependencies": {
+    "mongodb": "^6.10.0",
+    "dotenv": "^16.4.5"
+  }
+}
