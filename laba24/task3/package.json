@@ -1,0 +1,19 @@
+{
+  "name": "laba24-task3",
+  "version": "1.0.0",
+  "description": "Лабораторная работа №24 — Задание 3 (пагинация, фильтры, поиск)",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "Максим Мазан Борисович, группа 401, БТК",
+  "license": "MIT",
+  "dependencies": {
+    "@koa/router": "^13.1.1",
+    "dotenv": "^16.4.5",
+    "joi": "^17.13.3",
+    "koa": "^2.16.4",
+    "koa-bodyparser": "^4.4.1",
+    "mongodb": "^6.10.0"
+  }
+}

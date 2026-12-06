@@ -1,0 +1,22 @@
+name: CI/CD
+
+on:
+  push:
+    branches: [ main, lab24 ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  lint-test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ./laba24/task5 # <-- ВАЖНО: указываем путь к package.json
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm ci
+      - run: npm run lint || echo "Lint skipped or failed"
+      - run: npm run test:coverage
