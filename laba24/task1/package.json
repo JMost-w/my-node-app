@@ -1,0 +1,16 @@
+{
+  "name": "laba24-task1",
+  "version": "1.0.0",
+  "description": "Лабораторная работа №24 — Задание 1 (Koa + MongoDB)",
+  "main": "app.js",
+  "scripts": { "start": "node app.js" },
+  "author": "Максим Мазан Борисович, группа 401, БТК",
+  "license": "MIT",
+  "dependencies": {
+    "@koa/router": "^13.1.0",
+    "dotenv": "^16.4.5",
+    "koa": "^2.15.3",
+    "koa-bodyparser": "^4.4.1",
+    "mongodb": "^6.10.0"
+  }
+}

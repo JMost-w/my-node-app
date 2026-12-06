@@ -1,0 +1,26 @@
+version: '3.8'
+services:
+  mongo:
+    image: mongo:7
+    ports:
+      - "27017:27017"
+    environment:
+      MONGO_INITDB_DATABASE: bbmo_01_23
+    volumes:
+      - mongo_data:/data/db
+
+  app:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      MONGO_URI: mongodb://mongo:27017/bbmo_01_23
+      MONGO_DB: bbmo_01_23
+      PORT: 3000
+      JWT_ACCESS_SECRET: access_secret_change_me
+      JWT_REFRESH_SECRET: refresh_secret_change_me
+    depends_on:
+      - mongo
+
+volumes:
+  mongo_data:
